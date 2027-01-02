@@ -1,7 +1,7 @@
 # jarvis-redesign
 
-Jarvis ke **naye design / concept** ke liye rakha gaya repo. **Abhi isme code nahi hai** (repo khali hai,
-0 commit) — ye adhoora kaam hai, chhoda hua nahi.
+Jarvis ke **naye design / concept** ke liye rakha gaya repo. **Abhi isme code nahi hai** — is README ke aane
+se pehle repo bilkul khali tha (0 commit), ab sirf ye README hai. Ye adhoora kaam hai, chhoda hua nahi.
 
 ## Asli kaam kahan hai
 
